@@ -1,0 +1,30 @@
+# Dependencies & builds
+node_modules/
+build/
+dist/
+coverage/
+server.js
+
+# Secrets & environment files (keep .env.example)
+.env*
+!.env.example
+*.pem
+*.key
+
+# Runtime datasets, uploads, temp & rollback artifacts
+data/raw/*
+data/processed/*
+data/tmp/*
+data/.raw_rollback_*
+data/.proc_rollback_*
+uploads/
+*.zip
+*.pbix
+*.xlsx
+*.pdf
+
+# Logs, OS & editor files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

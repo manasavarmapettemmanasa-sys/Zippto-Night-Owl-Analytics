@@ -1,0 +1,6 @@
+{
+  "name": "Ziptto Night Owl Analytics",
+  "description": "Are Late-Night Orders Making or Losing Money? Enterprise data cleaning, SQL analysis, unit economics, A/B experimentation, and AI decision analytics for Ziptto's midnight-to-4 AM delivery launch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
